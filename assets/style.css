@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    color-scheme: dark;
+    font-family: 'Inter', sans-serif;
+    --bg: #0b1634;
+    --surface: rgba(255, 255, 255, 0.08);
+    --surface-strong: rgba(255, 255, 255, 0.14);
+    --border: rgba(255, 255, 255, 0.1);
+    --text: #f5f9ff;
+    --muted: #c6d4ff;
+    --primary: #2f8cff;
+    --green: #2bc98b;
+}
+
+body {
+    background: radial-gradient(circle at top left, rgba(47, 140, 255, 0.18), transparent 28%),
+                radial-gradient(circle at bottom right, rgba(43, 201, 139, 0.15), transparent 30%),
+                linear-gradient(180deg, #081029 0%, #07101f 100%);
+    color: var(--text);
+    min-height: 100%;
+}
+
+.bg-glass {
+    background: var(--surface);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+}
+
+.card-glass {
+    background: rgba(17, 27, 59, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.13);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #3399ff, #2bc98b);
+    border: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, #2b7ae0, #25a877);
+}
+
+.navbar-brand {
+    letter-spacing: 0.04em;
+}
+
+.hero-figure {
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-figure::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top left, rgba(43, 201, 139, 0.35), transparent 35%);
+}
+
+.hero-figure::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at bottom right, rgba(47, 140, 255, 0.26), transparent 30%);
+}
+
+.card .badge {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    transition: transform 0.25s ease;
+}
+
+.img-cover {
+    object-fit: cover;
+    height: 220px;
+}
+
+.avatar-placeholder {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3399ff, #2bc98b);
+    color: #fff;
+    font-weight: 700;
+}
+
+.footer {
+    background: rgba(8, 14, 36, 0.95);
+}
+
+.input-group .form-control,
+.form-control,
+textarea {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e9efff;
+}
+
+.form-control:focus,
+textarea:focus {
+    box-shadow: none;
+    border-color: rgba(43, 201, 139, 0.9);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.form-label {
+    color: var(--muted);
+}
+
+.section-title {
+    letter-spacing: 0.04em;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, rgba(47, 140, 255, 0.9), rgba(43, 201, 139, 0.85));
+}
+
+.card-glass-sm {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 24px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+}
+
+.comment-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 768px) {
+    .hero-figure {
+        min-height: 320px;
+    }
+}
